@@ -18,14 +18,34 @@ export default function TaskCard({ task, index, moveTask, deleteTask, openEditMo
             {task.title}
         </p>
 
-        <button onClick={() => moveTask(task.id, "back")}>◀
-        </button>
+        <div className="taskActions">
+          <button
+            className="taskButton"
+            onClick={() => moveTask(task.id, "back")}
+            aria-label="Move task back"
+            title="Move back"
+          >
+            ◀
+          </button>
 
-        <button onClick={() => moveTask(task.id, "forward")}>▶
-        </button>
+          <button
+            className="taskButton"
+            onClick={() => moveTask(task.id, "forward")}
+            aria-label="Move task forward"
+            title="Move forward"
+          >
+            ▶
+          </button>
 
-        <button onClick={() => deleteTask(task.id)}>🗑
-        </button>
+          <button
+            className="taskButton delete"
+            onClick={() => deleteTask(task.id)}
+            aria-label="Delete task"
+            title="Delete"
+          >
+            🗑
+          </button>
+        </div>
 
         </div>
       )}

@@ -8,7 +8,8 @@ Tasks are saved in the browser using localStorage.
 
 - Create new tasks
 - Edit tasks using a modal
-- Move tasks between columns
+- Move tasks between columns with buttons or drag and drop
+- Reorder tasks within a column
 - Delete tasks
 - Tasks persist using localStorage
 - Simple and clean Kanban layout
@@ -19,35 +20,47 @@ Tasks are saved in the browser using localStorage.
 - JavaScript
 - CSS
 - Vite
+- [@hello-pangea/dnd](https://github.com/hello-pangea/dnd) (drag and drop)
 
 ## Project Structure
 
+```
 src/
-components/
-AddTask.jsx
-Board.jsx
-Column.jsx
-TaskCard.jsx
-EditTaskModal.jsx
+└── components/
+    ├── AddTask.jsx
+    ├── Board.jsx
+    ├── Column.jsx
+    ├── TaskCard.jsx
+    └── EditTaskModal.jsx
+```
 
 ## Installation
 
-- Clone the repository:
+1. Clone the repository:
 
-```bash
-git clone https://github.com/AllanTran90/Side-stuff.git
+   ```bash
+   git clone https://github.com/AllanTran90/kanban-board.git
+   ```
 
-- Go to the project folder:
+2. Go to the project folder:
 
- cd Side-stuff/react.project/kanban-board
+   ```bash
+   cd kanban-board
+   ```
 
- - Install dependencies
- npm install
+3. Install dependencies:
 
- - Start the development server
- npm run dev
+   ```bash
+   npm install
+   ```
 
- ## Author
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Author
 
 Allan Tran  
 Web Development Student (WU25)
