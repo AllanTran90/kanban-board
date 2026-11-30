@@ -197,6 +197,47 @@
   box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
 }
 
+/* task buttons */
+.taskActions {
+  display: flex;
+  gap: 6px;
+}
+
+.taskButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 28px;
+  padding: 0;
+  font-size: 14px;
+  color: #334155;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.taskButton:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+
+.taskButton:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+.taskButton.delete {
+  margin-left: auto;
+}
+
+.taskButton.delete:hover {
+  background: #fee2e2;
+  border-color: #f87171;
+}
+
 /* drag and drop */
 .taskList {
   min-height: 60px;
